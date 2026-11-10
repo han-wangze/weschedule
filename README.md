@@ -16,7 +16,7 @@
   <img src="https://han-wangze.github.io/hanwangze/img/shot-3.jpg" width="196" alt="日程列表：按日期分组，冲突日程带警示标记">
 </p>
 
-演示视频（32 秒实机录屏）与完整交互流程见[作品集展示页](https://han-wangze.github.io/hanwangze/weschedule.html)。
+演示视频（实机录屏）与完整交互流程见[作品集展示页](https://han-wangze.github.io/hanwangze/weschedule.html)。
 
 ## 一、产品背景
 
